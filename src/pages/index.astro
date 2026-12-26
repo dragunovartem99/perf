@@ -4,8 +4,8 @@ import { getCollection } from "astro:content";
 import ChapterCard from "@/components/ChapterCard.astro";
 import DeathList from "@/components/DeathList.astro";
 import PerfCard from "@/components/PerfCard.astro";
-import { CHAPTER_IDS, pageOrder } from "@/taxonomy";
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import { CHAPTER_IDS, pageOrder } from "@/taxonomy";
 
 const entries = pageOrder(await getCollection("perf"));
 
